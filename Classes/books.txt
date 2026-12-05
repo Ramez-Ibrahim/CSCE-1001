@@ -1,0 +1,4 @@
+The Hobbit|J.R.R. Tolkien|3|12.50
+Clean Code|Robert Martin|2|35.00
+Dune|Frank Herbert|0|9.99
+Intro to C++|Bjarne Stroustrup|5|45.25
